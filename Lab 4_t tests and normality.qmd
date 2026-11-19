@@ -113,7 +113,7 @@ Again, look at the data dictionary to better understand how these two variables 
 ### Challenge Question:
 Calculate and map the percentage of households reporting displacement (ND_DISPLACE) by state. To do so, you'll need to start with a version of the dataset that excludes non-valid responses and then calculate the percentage displaced by state.
 
-Once you've calculated that estimate, map it out using the `states_albers` geopackage file in the data folder. Provide a brief description of the patterns you observe.
+Once you've calculated that estimate, map it out using the `states_albers` geopackage file in the data folder. You'll have to join them using the `fips_state` variable in the geopackage file and the `EST_ST` variable in the PULSE data. Provide a brief description of the patterns you observe.
 
 ```{r}
 #Code goes here
