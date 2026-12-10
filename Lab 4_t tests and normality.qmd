@@ -59,6 +59,8 @@ You'll be conducting a two-sample test of difference to look at whether the numb
 
 ```
 
+{Your response here}
+
 ### Testing the difference in number of children.
 
 Now you can test whether the number of children differs between displaced and non-displaced households.
@@ -76,10 +78,12 @@ Now you can test whether the number of children differs between displaced and no
 **Task 5** _Interpret the results of the analysis you did in task 4._ 
   * Do you reject the null hypothesis? Why or why not? 
   * Based on the test result and the group means, what can we conclude about differences in the number of children between these two groups?
+  
+{Your response here}
 
 ### Identifying differences in time displaced by natural disasters across income groups
 
-In Part 2, you used a test of difference that included a continuous and categorical variable. In this section, you'll focus only on households displaced by natural disasters to identify statistically significant differences in time displaced using two categorical variables: one placing responses into groups by income (INCOME) and the other showing the time displaced (ND_HOWLONG). 
+You have now used a test of difference that included a continuous and categorical variable. In this section, you'll focus only on households displaced by natural disasters to identify statistically significant differences in time displaced using two categorical variables: one placing responses into groups by income (INCOME) and the other showing the time displaced (ND_HOWLONG). 
 
 Again, look at the data dictionary to better understand how these two variables are structured. 
 
@@ -95,7 +99,7 @@ Again, look at the data dictionary to better understand how these two variables 
 
 ```
 
-**Task 8** _Run a chi-square test on your contingency table to assess whether there are statistically significant differences in displacement time between these income groups. You'll likely need to delete the INCOME variable to do so._ 
+**Task 8** _Run a chi-square test on your contingency table to assess whether there are statistically significant differences in displacement time between these income groups. You'll have to remove the `INCOME` column so only the count columns remain._ 
 
 ```{r Task8}
 
