@@ -32,11 +32,12 @@ You'll use this data to answer two research questions:
 * Is there a relationship between household income and a household's ability to return to its place of residence after being displaced? 
 
 ## Assessment criteria
-This lab assesses the following learning standards:
+For this lab to be marked complete, your submission must meet **all** of the following criteria:
 
-21. Assess the normality of a variable and use those results to select between parametric and non-parametric statistical tests.
-23. Apply two-sample tests of difference and accurately interpret results in terms of hypothesis testing, statistical significance, and the direction and magnitude of any differences.
-24. Construct contingency tables and apply chi-square tests to assess association between categorical variables, interpreting results in terms of significance and practical meaning.
+1. **Renders cleanly.** The document renders without errors, with code, tables, and plots visible. Tables are shown with `kable()`.
+2. **Data and normality.** The Pulse data are filtered to valid responses for `THHLD_NUMKID` and `ND_DISPLACE`. A histogram or Q-Q plot is displayed, and your response interprets what it shows about the normality of the variable.
+3. **Two-sample test.** Your response selects an appropriate test based on normality, explains why it fits, and states hypotheses. You run the test and calculate means correctly. Your interpretation states whether you reject the null and what the results and means show about the number of children in displaced and non-displaced households.
+4. **Chi-square test.** The unfiltered data are reloaded and filtered to displaced households with valid `INCOME` and `ND_HOWLONG` responses. A contingency table (income groups as rows) is created, a chi-square test is run, and the percentage of households in each income group displaced less than a week is calculated. Your response states whether you reject the null and what the results show about differences in how quickly households returned.
 
 ### Loading/filtering data and checking for normality.
 
